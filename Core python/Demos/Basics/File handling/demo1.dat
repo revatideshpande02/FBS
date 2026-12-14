@@ -1,0 +1,7 @@
+// OPL Data
+// Created: 09/12/26
+
+nbItems = 3;
+values = [10, 20, 30];
+weights = [2, 5, 7];
+capacity = 10;

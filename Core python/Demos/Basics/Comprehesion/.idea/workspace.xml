@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e4825ede-3bc9-4c09-8e10-90533a63ab9b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../OOP/Case Study/Emp.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Data Structures/Algorithm/binary_search.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Data Structures/Algorithm/binary_search.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000941664704" />
+      <entry key="MS500" value="1.0676624576871796" />
+      <entry key="S2" value="1.858867017077463" />
+      <entry key="S5" value="2.6052790736395313" />
+      <entry key="S10" value="3.6759503930382675" />
+      <entry key="S30" value="6.179658970473672" />
+      <entry key="S60" value="7.851197884228972" />
+      <entry key="M2" value="9.840468468294402" />
+      <entry key="M5" value="12.273480302513422" />
+      <entry key="M10" value="13.487528657060333" />
+      <entry key="M15" value="13.954828516829744" />
+      <entry key="M30" value="14.457961458417094" />
+      <entry key="H1" value="14.723915296172983" />
+      <entry key="H2" value="14.860665076317272" />
+      <entry key="H4" value="14.9300060582737" />
+      <entry key="D1" value="14.988288712542111" />
+      <entry key="W1" value="14.998325837703147" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.5407215326543183E-5" />
+      <entry key="MS500" value="0.1650569195780141" />
+      <entry key="S2" value="1.392342132929205" />
+      <entry key="S5" value="2.3482832409063854" />
+      <entry key="S10" value="3.464923366627368" />
+      <entry key="S30" value="6.034131035196725" />
+      <entry key="S60" value="7.756375724227265" />
+      <entry key="M2" value="9.783020969322825" />
+      <entry key="M5" value="12.246301875610953" />
+      <entry key="M10" value="13.47295082857834" />
+      <entry key="M15" value="13.944860328254883" />
+      <entry key="M30" value="14.452843965808913" />
+      <entry key="H1" value="14.721321476245453" />
+      <entry key="H2" value="14.859359171745618" />
+      <entry key="H4" value="14.929350828364724" />
+      <entry key="D1" value="14.988179188728722" />
+      <entry key="W1" value="14.998310183603326" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MYSPavJHMIiQwv8IUz9Qo4WMaP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.demo2.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/revativikasdeshpande/Desktop/FBS/Core python/Demos/Basics/Comprehesion",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "editor.preferences.appearance"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.329" />
+        <option value="bundled-python-sdk-9e1d95ea72ba-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.329" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e4825ede-3bc9-4c09-8e10-90533a63ab9b" name="Changes" comment="" />
+      <created>1795525984863</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795525984863</updated>
+      <workItem from="1795525985921" duration="1820000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Comprehesion$demo2.coverage" NAME="demo2 Coverage Results" MODIFIED="1795526627601" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
