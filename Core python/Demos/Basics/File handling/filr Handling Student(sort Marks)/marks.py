@@ -36,7 +36,7 @@ try:
     for s in students:
         s.display()
 
-    print("Data stored successfully!")
+    print("student stored successfullyyy")
 
 except Exception as e:
     print("Error:", e)
